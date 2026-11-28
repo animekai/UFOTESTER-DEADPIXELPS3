@@ -108,7 +108,6 @@ make clean    # limpia objetos y artefactos
 
 ```
 .
-├── AGENTS.md              # reglas del proyecto (versión, PKG, logs)
 ├── Makefile               # build, versión, título y subida FTP
 ├── README.md              # esta guía
 ├── ps3/

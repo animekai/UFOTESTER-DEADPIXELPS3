@@ -9,6 +9,9 @@ build/
 out/
 backups/
 
+# Reglas locales (no se suben al repo)
+AGENTS.md
+
 # Temporales
 *.tmp
 *.bak
