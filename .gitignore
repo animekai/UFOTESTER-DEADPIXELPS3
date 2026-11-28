@@ -1,0 +1,15 @@
+# Artefactos de compilación
+*.o
+*.elf
+*.self
+*.fake.self
+*.gnpdrm.pkg
+EBOOT.BIN
+build/
+out/
+backups/
+
+# Temporales
+*.tmp
+*.bak
+.DS_Store
