@@ -29,7 +29,7 @@
 
 ## 4. Despliegue a PS3 (FTP + webMAN MOD) — AUTOMÁTICO
 - **Consola:** PS3 Super Slim con HEN en IP `192.168.100.82`, puerto FTP `21`.
-- **Regla activa:** cada vez que se genera un PKG (`make pkg`) se borra el log anterior y se sube automáticamente a `/dev_hdd0/packages/` mediante `tools/ftp_upload.py`.
+- **Regla activa:** cada vez que se genera un PKG (`make pkg`) se borra el log anterior, se listan los `.pkg` ya presentes en `/dev_hdd0/packages/`, se sube el nuevo y se eliminan solo las versiones anteriores de este proyecto (mismo prefijo de PKG) para evitar acumulación sin borrar otros homebrew (todo vía `tools/ftp_upload.py`).
 - Si el HEN está apagado o el FTP falla, **solo avisar** con el error; no reintentar en bucle: el usuario sube el PKG manualmente.
 - Para instalar/reiniciar vía webMAN MOD hace falta petición explícita.
 - Subida manual de respaldo: `curl -T out/Test-Fixers_PS3_v0.1_MMDD-HHMM.pkg "ftp://192.168.100.82:21/dev_hdd0/packages/"`

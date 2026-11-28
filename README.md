@@ -94,6 +94,11 @@ make clean    # limpia objetos y artefactos
 - Respaldo: `backups/`
 - Título interno: **`UFO TESTER & DEAD PIXEL PS3 v0.1 (MMDD-HHMM)`**
 
+> El script **lista los PKG anteriores de este proyecto**, sube el nuevo y **borra solo
+> las versiones viejas con el mismo prefijo** (`Test-Fixers_PS3_`) para que no se acumulen,
+> sin tocar otros homebrew. Borra después del upload para no dejar la consola sin paquete
+> si falla la transferencia.
+>
 > Si el FTP falla, el PKG queda en `out/` y el script solo avisa:
 > se puede subir manualmente a `/dev_hdd0/packages/`.
 
